@@ -1,3 +1,5 @@
 /target
 /pkg
 /freshfetch.tar.gz
+config.bat
+node_modules
