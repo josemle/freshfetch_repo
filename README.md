@@ -10,7 +10,7 @@
 Freshfetch is an alternative to [Neofetch](https://github.com/dylanaraps/neofetch)
 written in Rust with a focus on customization.
 
-## Warning:
+## Warning: 
 Freshfetch is not to a "completed" state yet. Right now, it's in a "beta" of
 sorts, with a lot of room for optimization and improvement. If you run into any
 problems, be sure to file an issue so that it can be fixed!
